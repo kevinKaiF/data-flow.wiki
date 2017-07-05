@@ -1,7 +1,12 @@
-整个dataflow系统分为三部分dashboard,node,dubbo-service，启动步骤
-## dubbo-service
+整个dataflow系统分为三部分dashboard,node,dubbo-service
+## 启动之前准备好
+* mysql数据库
+* zookeeper
+## 启动步骤
+1 启动dubbo-service
 data-flow将实例的配置信息，以及系统信息存放在mysql数据库。与该数据库的访问封装成dubbo，所以dubbo-service提供与该数据库交互。
-准备好一个mysql数据库，执行`init.sql`初始化数据库
+
+执行`init.sql`初始化数据库
 
 解压
 ``` 
@@ -12,7 +17,6 @@ tar -zxvf data-flow-service-assembly.tar.gz
 cd data-flow-service/conf
 vi db.properties
 ```
-
 启动
 ```
 sh data-flow-service/bin/start.sh
@@ -21,14 +25,18 @@ sh data-flow-service/bin/start.sh
 ```
 sh data-flow-service/bin/stop.sh
 ```
-## dashboard
+2 启动dashboard
 dashboard是个管理系统，管理实例instance的生命周期，还有系统的告警配置。
 
 解压
 ``` 
 tar -zxvf data-flow-dashboard-assembly.tar.gz
 ```
-
+修改zk地址
+```
+cd data-flow-dashboard/conf
+vi application.properties
+```
 启动
 ```
 sh data-flow-dashboard/bin/start.sh
@@ -46,7 +54,11 @@ node-producer会运行producer类型的实例instance，而node-consumer会运�
 ``` 
 tar -zxvf data-flow-node-producer-assembly.tar.gz
 ```
-
+修改zk地址
+```
+cd data-flow-node-producer/conf
+vi application.properties
+```
 启动
 ```
 sh data-flow-node-producer/bin/start.sh
