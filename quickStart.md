@@ -69,3 +69,9 @@ sh data-flow-node-producer/bin/stop.sh
 data-flow-node-consumer的操作同上
 
 4. 访问http://host:9099/dashboard
+![dashboard](image/dashboard-main.png)
+左边栏有4个目录：
+* 数据实例
+* 输出数据源
+* 节点监控
+* 系统配置
