@@ -70,12 +70,11 @@ data-flow-node-consumer的操作同上
 
 4. 访问http://host:9099/dashboard
 ![dashboard](image/dashboard-main.png)
-左边栏有4个目录：
-* 数据实例
- 创建数据数据实例需要三个步骤：
- ![step1](image/instance-create-step1.png)
- ![step2](image/instance-create-step2.png)
- ![step3](image/instance-create-step3.png)
-* 输出数据源
-* 节点监控
-* 系统配置
+  创建数据数据实例需要如下几个步骤：
+  1) 创建实例，类型表示从哪里取数据，如果同步mysql，这个类型就是mysql.
+  ![step1](image/instance-create-step1.png)
+  2) 过滤需要同步的数据库表字段，如果不需要过滤直接跳过
+  ![step2](image/instance-create-step2.png)
+  3) 配置输出数据源，需要点击“输出数据源目录”，创建你需要的数据源
+  ![step3](image/instance-create-step3.png)
+  4) 点击启动按钮就可以启动instance
