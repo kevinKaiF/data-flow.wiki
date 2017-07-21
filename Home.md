@@ -6,5 +6,5 @@ Node则是用于执行instance的系统，Node由zookeeper进行集群管理。<
 Dashboard启动instance时，按负载均衡的方式选中一个Node执行instance，Node可以将数据发送到不同的系统。
 
 ## dashboard
-![](image/dashboard.png)
+![](image/dashboard-main.png)
 dashboard是个管理系统
