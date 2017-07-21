@@ -22,4 +22,4 @@ node用于执行`instance`，所有的node注册到zookeeper上，由zookeeper�
 node节点注册路径格式是`/dataflow/node/${host}:${port}`。
 运行在此node上的`instance`也会注册到zookeeper上，`producer`类型的`instance`路径是`/dataflow/node/producer/${instanceName}`，
 consumer类型的`instance`路径是`/dataflow/node/consumer/${instanceName}`。
-同时node会把运行在此node上`intance`运行路径更新到数据库，以防node挂掉后重新启动这些`instance`。
+同时node会把运行在此node上`intance`_**运行路径**_更新到数据库，以防node挂掉后重新启动这些`instance`。
