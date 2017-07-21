@@ -5,7 +5,7 @@ dashboard系统就是管理instance的生命周期，将`instance`的信息通�
 node则是用于执行`instance`的系统，node由zookeeper进行集群管理。<br>
 dashboard启动`instance`时，按负载均衡的方式选中一个node执行instance，node可以将数据发送到不同的系统。
 
-## dashboard
+# **dashboard**
 ![](image/dashboard-main.png)
 dashboard是个管理系统管理，有数据实例、输出数据源、节点监控和系统配置这个四个目录。
 ### 数据实例
@@ -17,7 +17,7 @@ dashboard是个管理系统管理，有数据实例、输出数据源、节点�
 ### 系统配置
 目前主要配置node系统的告警，暂时只支持邮件告警。
 
-## node
+# **node**
 node用于执行`instance`，所有的node注册到zookeeper上，由zookeeper进行集群管理。
 node节点注册路径格式是`/dataflow/node/${host}:${port}`。
 运行在此node上的`instance`也会注册到zookeeper上，`producer`类型的`instance`路径是`/dataflow/node/producer/${instanceName}`，
