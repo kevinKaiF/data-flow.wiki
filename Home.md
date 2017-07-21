@@ -20,6 +20,6 @@ dashboard是个管理系统管理，有数据实例、输出数据源、节点�
 ## node
 node用于执行`instance`，所有的node注册到zookeeper上，由zookeeper进行集群管理。
 node节点注册路径格式是`/dataflow/node/${host}:${port}`。
-运行instance也会注册到zookeeper上，`producer`类型的`instance`路径是`/dataflow/node/producer/${instanceName}`，
+运行在此node上的`instance`也会注册到zookeeper上，`producer`类型的`instance`路径是`/dataflow/node/producer/${instanceName}`，
 consumer类型的`instance`路径是`/dataflow/node/consumer/${instanceName}`。
-同时node会把运行在此node上的intance更新到数据库。
+同时node会把运行在此node上`intance`运行路径更新到数据库，以防node挂掉后重新启动这些`instance`。
