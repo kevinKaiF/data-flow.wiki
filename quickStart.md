@@ -72,6 +72,10 @@ data-flow-node-consumer的操作同上
 ![dashboard](image/dashboard-main.png)
 左边栏有4个目录：
 * 数据实例
+ 创建数据数据实例需要三个步骤：
+ ![step1](image/instance-create-step1.png)
+ ![step2](image/instance-create-step2.png)
+ ![step3](image/instance-create-step3.png)
 * 输出数据源
 * 节点监控
 * 系统配置
